@@ -1,0 +1,5 @@
+s1 = "IB"
+s2 = "Science"
+s3 = s1 + "Computer" + s2
+
+print(s3)
